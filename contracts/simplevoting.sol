@@ -73,8 +73,8 @@ contract SimpleVoting {
         uint[] memory result = new uint[](len);
         uint max;
         for (uint256 index = 0; index < len; index++) {
-            if (result[i] > max) {
-                max = result[i];
+            if (result[index] > max) {
+                max = result[index];
             }
         }
         bool[] memory winner = new bool[](len);
